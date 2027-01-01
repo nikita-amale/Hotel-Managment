@@ -1,102 +1,133 @@
-# Hotel Management System
+# 🏨 Hotel Management System
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+![Java](https://img.shields.io/badge/Java-8%2B-orange)
+![MySQL](https://img.shields.io/badge/Database-MySQL-blue)
 
-A Java Swing-based hotel management system with MySQL integration.
+## 📌 Introduction
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Features](#features)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-- [Usage](#usage)
-- [Screenshots](#screenshots)
-- [Configuration](#configuration)
-- [Database Schema](#database-schema)
-- [Reports](#reports)
-- [Contributing](#contributing)
-- [License](#license)
+The **Hotel Management System** is a Java-based desktop application developed using Java Swing and MySQL. It is designed to simplify hotel operations by providing an easy-to-use interface for managing customers, room bookings, room availability, check-in/check-out activities, and billing.
 
-## Introduction
+The application helps hotel staff manage daily activities efficiently while maintaining customer and booking information in a MySQL database.
 
-The Hotel Management System is a Java-based application designed to simplify and automate various hotel management tasks. It offers an intuitive user interface created with Java Swing and leverages a MySQL database for data storage. This system can be used by hotel staff to manage bookings, customer information, room status, and more efficiently.
+## ✨ Features
 
-## Features
-
-- User-friendly GUI for easy interaction.
-- Management of customer data, including check-in and check-out.
-- Booking management for different room types.
-- Room status tracking and availability.
-- Billing and invoicing system.
+- User-friendly graphical interface using Java Swing.
+- Customer information management.
+- Customer check-in and check-out management.
+- Room booking for different room types.
+- Room availability and status tracking.
+- Billing and invoice management.
 - Reports and statistics generation.
+- MySQL database integration for data storage.
 
-## Getting Started
+## 🛠️ Technologies Used
+
+- **Programming Language:** Java
+- **GUI Framework:** Java Swing
+- **Database:** MySQL
+- **IDE:** VS Code / Eclipse
+- **Version Control:** Git and GitHub
+
+## 📋 Table of Contents
+
+- [Introduction](#-introduction)
+- [Features](#-features)
+- [Technologies Used](#️-technologies-used)
+- [Getting Started](#-getting-started)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Usage](#-usage)
+- [Screenshots](#-screenshots)
+- [Database Schema](#-database-schema)
+- [Contributing](#-contributing)
+- [License](#-license)
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
-Before you can use or contribute to this project, you need to have the following software and tools installed on your system:
+Before running the application, make sure you have installed:
 
-- Java Development Kit (JDK) - Version 8 or higher
+- Java Development Kit (JDK 8 or higher)
 - MySQL Database Server
-- Git (optional, for cloning the repository)
-- VS Code
+- Git (optional)
+- VS Code or Eclipse IDE
 
 ### Installation
 
-1. Clone the repository to your local machine using Git or download it as a ZIP file.
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/JagrutThakare/hotel-management-system.git
 ```
 
-2. **Open the project in your preferred Java IDE** (e.g., IntelliJ, Eclipse).
+2. Open the project in your preferred Java IDE.
 
-3. **Set up the MySQL database** by importing the provided SQL dump file (instructions may vary depending on your MySQL client).
+3. Set up the MySQL database by importing the provided SQL file.
 
-4. **Configure the database connection settings** in the project code to match your MySQL server.
+4. Configure the database connection settings according to your local MySQL configuration.
 
-5. **Build and run the application**.
+5. Build and run the application.
 
-## Configuration
-- Run the source command in mysql terminal
-> source queries.sql
+## ⚙️ Configuration
 
-- Double Click on the Jar File
+1. Start your MySQL server.
+2. Open the MySQL command-line client.
+3. Execute the following command to import the database queries:
 
-## Usage
+```sql
+source queries.sql;
+```
 
-- **Launch the application**.
-- Use the GUI to **navigate and perform various hotel management tasks**.
-- Follow the on-screen instructions to **manage customers, bookings, rooms, and generate reports**.
+4. Make sure the database connection details in the project match your MySQL configuration.
 
-## Screenshots
-![Alt text](images/img2.png)
-![Alt text](images/img3.png)
-![Alt text](images/img4.png)
-![Alt text](images/img5.png)
-![Alt text](images/img6.png)
+5. You can also launch the application using the provided JAR file, if available.
 
+## 💻 Usage
 
-## Database Schema
-![Alt text](images/img1.png)
+1. Launch the Hotel Management System application.
+2. Navigate through the graphical user interface.
+3. Manage customer details and room bookings.
+4. Track room availability and customer check-in/check-out.
+5. Generate bills and manage hotel operations.
 
-## Contributing
-We welcome contributions to this project. To contribute, please follow the steps outlined in our [Contributing Guidelines](CONTRIBUTING.md).
+## 📸 Screenshots
 
-## Contributing
+The following screenshots demonstrate the application's user interface and functionality.
 
-We welcome contributions to this project. To contribute, follow these steps:
+![Hotel Management Screenshot](images/img2.png)
 
-1. **Fork the repository**.
-2. **Create a new branch** for your feature or bug fix.
-3. Make your changes and **commit them**.
-4. **Push your changes to your fork**.
-5. **Create a pull request to the original repository**.
+![Hotel Management Screenshot](images/img3.png)
 
-Please read our **[Contribution Guidelines](CONTRIBUTING.md)** for more details.
+![Hotel Management Screenshot](images/img4.png)
 
-## License
+![Hotel Management Screenshot](images/img5.png)
 
-This project is licensed under the **MIT License** - see the **[LICENSE](LICENSE)** file for details.
+![Hotel Management Screenshot](images/img6.png)
 
+## 🗄️ Database Schema
+
+The application uses MySQL to store and manage hotel-related information.
+
+![Database Schema](images/img1.png)
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+If you would like to improve this project:
+
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Make your changes and commit them.
+4. Push your changes to your fork.
+5. Submit a pull request.
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+
+---
+
+⭐ If you find this project useful, don't forget to give it a star!
